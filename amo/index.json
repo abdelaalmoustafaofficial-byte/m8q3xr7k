@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T10:43:33.146Z",
+  "generated_at": "2026-12-19T11:48:11.396Z",
   "counts": {
     "lesson": 1,
-    "template": 1,
-    "code": 1,
+    "template": 2,
+    "code": 3,
     "showcase": 1,
     "directory": 3
   },
@@ -27,6 +27,24 @@
       "url": "/templates/jadwal-30-yom/"
     },
     {
+      "title": "خط موشن جرافيك: فريمات + مزامنة صوت + مزج",
+      "slug": "video-motion",
+      "type": "code",
+      "mode": "creator_daily",
+      "level": "متقدم",
+      "author": "فريق AMO",
+      "tags": [
+        "موشن جرافيك",
+        "فيديو",
+        "بايثون"
+      ],
+      "summary": "تلات سكربتات بتشتغل ورا بعض: واحد بيرسم الفريمات (٣٠ إطار في الثانية بحركة كاميرا)، وواحد بيظبط السكربت على وقفات الصوت الحقيقية، وواحد بيمكس الموسيقى والمؤثرات مع خفض الصوت وقت الكلام.",
+      "source_ref": "https://drive.google.com/file/d/1izVBdTYOl5TtGyuTo9wj6qcg1l80wye_/view",
+      "updated_at": "2026-12-19",
+      "path": "packages/video-motion",
+      "url": "/packages/video-motion/"
+    },
+    {
       "title": "قبل وبعد: منشور متجر أثاث",
       "slug": "qabl-wa-baad-post-athath",
       "type": "showcase",
@@ -45,6 +63,24 @@
       "url": "/showcase/qabl-wa-baad-post-athath/"
     },
     {
+      "title": "كابشنز جاهزة للاستيراد في Buffer — ٣ موجات",
+      "slug": "kapshenz-buffer",
+      "type": "template",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "فريق AMO",
+      "tags": [
+        "كابشنز",
+        "سوشيال ميديا",
+        "Buffer"
+      ],
+      "summary": "٢٦ كابشن مكتوبين وجاهزين للاستيراد في Buffer: موجة فيسبوك (١٠)، موجة إنستجرام (١٠)، وموجة تالتة (٦). الملف بأربع أعمدة: النص، لينك الصورة، التاجات، ووقت النشر.",
+      "source_ref": "https://drive.google.com/file/d/1S8SR_1sGB-q_pb4mlTG8UKLCzED1Myug/view",
+      "updated_at": "2026-12-19",
+      "path": "content/templates/kapshenz-buffer",
+      "url": "/templates/kapshenz-buffer/"
+    },
+    {
       "title": "منشور واحد بيبيع: أربع خطوات بالترتيب",
       "slug": "post-wahed-bybi3",
       "type": "lesson",
@@ -61,6 +97,24 @@
       "updated_at": "2026-12-19",
       "path": "content/lessons/post-wahed-bybi3",
       "url": "/lessons/post-wahed-bybi3/"
+    },
+    {
+      "title": "مولّد قوالب بوستات ١٠٨٠×١٣٥٠ — ١٣ فورمة",
+      "slug": "post-templates",
+      "type": "code",
+      "mode": "creator_daily",
+      "level": "متوسط",
+      "author": "فريق AMO",
+      "tags": [
+        "قوالب",
+        "بوستات",
+        "تصميم"
+      ],
+      "summary": "سكربت بايثون بيطلع ١٢ قالب بوست عام زائد كارت عرض، بمقاس ١٠٨٠×١٣٥٠، وبيصدرهم PNG عن طريق كروم. فيه نسخة جاهزة لعيادة أسنان كمثال.",
+      "source_ref": "https://drive.google.com/file/d/1XsY0XcAp8w0J4Nxz4zWHfP3WkqlzsSgC/view",
+      "updated_at": "2026-12-19",
+      "path": "packages/post-templates",
+      "url": "/packages/post-templates/"
     },
     {
       "title": "ميزان العرض: قيس منشورك قبل ما تنشر",
