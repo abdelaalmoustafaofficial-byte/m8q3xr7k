@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T12:12:37.101Z",
+  "generated_at": "2026-12-19T12:27:06.506Z",
   "counts": {
-    "lesson": 15,
+    "lesson": 12,
     "template": 2,
     "code": 3,
     "showcase": 1,
@@ -315,41 +315,6 @@
       "url": "/lessons/awel-3-thawany.html"
     },
     {
-      "title": "الغرور بيضيّع شغلك",
-      "slug": "ghoroor",
-      "type": "lesson",
-      "mode": "creator_daily",
-      "level": "مبتدئ",
-      "author": "AMO Studio",
-      "tags": [
-        "تطوير الذات",
-        "مهارات مهنية"
-      ],
-      "summary": "الغرور مش بيخليك تبين أقوى.",
-      "source_ref": "https://youtu.be/0i_4RBTSgVc",
-      "updated_at": "2026-11-21",
-      "path": "content/lessons/ghoroor",
-      "url": "/lessons/ghoroor.html"
-    },
-    {
-      "title": "خلّي المساعد يفكّرك باللي نسيته",
-      "slug": "el-mosaed-yefakkarek",
-      "type": "lesson",
-      "mode": "creator_daily",
-      "level": "مبتدئ",
-      "author": "AMO Studio",
-      "tags": [
-        "تنظيم الشغل",
-        "إنتاجية",
-        "مساعد"
-      ],
-      "summary": "حاجة نسيتها ومحتاجها؟",
-      "source_ref": "https://youtu.be/tV5JmFbV5pQ",
-      "updated_at": "2026-11-20",
-      "path": "content/lessons/el-mosaed-yefakkarek",
-      "url": "/lessons/el-mosaed-yefakkarek.html"
-    },
-    {
       "title": "اعتذار لمديرك… مكتوب صح",
       "slug": "etizar-le-modirek",
       "type": "lesson",
@@ -366,24 +331,6 @@
       "updated_at": "2026-11-18",
       "path": "content/lessons/etizar-le-modirek",
       "url": "/lessons/etizar-le-modirek.html"
-    },
-    {
-      "title": "اعمل Moodboard احترافي في دقايق بـ Claude",
-      "slug": "moodboard-claude",
-      "type": "lesson",
-      "mode": "creator_daily",
-      "level": "متوسط",
-      "author": "AMO Studio",
-      "tags": [
-        "موود بورد",
-        "Claude",
-        "تصميم"
-      ],
-      "summary": "فيديو من قناة AMO: طريقة عمل Moodboard احترافي في دقايق باستخدام Claude.",
-      "source_ref": "https://youtu.be/uljZvGmboqk",
-      "updated_at": "2026-11-17",
-      "path": "content/lessons/moodboard-claude",
-      "url": "/lessons/moodboard-claude.html"
     }
   ]
 }
