@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="assets/style.css">
 
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">روح للمحتوى</a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -27,6 +27,13 @@
     <p class="foot-note">كل حاجة هنا مكتوبة بالمصري، وبتتحدّث يوميًا.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var head=document.querySelector('.site-head');
+  function onScroll(){ if(!head) return; head.classList.toggle('is-stuck', window.scrollY > 24); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
 <script>
 (function(){
   function norm(s){return (s||'').toLowerCase().replace(/[\u064B-\u0652\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');}
