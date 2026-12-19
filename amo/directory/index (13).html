@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدليل — AMO</title>
+<meta name="description" content="أدوات ومصادر اتأكدنا إنها شغالة.">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<meta name="theme-color" content="#09162e">
+<link rel="preload" href="../assets/fonts/cairo-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">روح للمحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../"><img class="brand-mark" src="../assets/logo.png" alt="" width="34" height="34"><span>AMO</span></a>
+    <nav class="nav"><a href="../">الرئيسية</a><a href="../share/">شارك</a><a href="../lessons/">الدروس</a><a href="../templates/">القوالب</a><a href="../packages/">الأكواد</a><a href="../showcase/">أمثلة</a><a href="../directory/" class="on">الدليل</a><a href="../service/">الخدمة</a></nav>
+  </div>
+</header>
+<main id="main"><section class="wrap section">
+  <div class="section-head">
+    <div><h1>الدليل</h1><p class="lede">أدوات ومصادر اتأكدنا إنها شغالة. كل رابط هنا مفتوح ومتأكد منه بتاريخه.</p></div>
+    <input id="search" class="search" type="search" placeholder="دوّر في الدليل…" aria-label="بحث">
+  </div>
+  <div class="grid"><a class="card" data-search="قناة AMO على يوتيوب شورتات وحلقات بتشرح الشغل بالذكاء الاصطناعي وباقة المحتوى خطوة بخطوة. يوتيوب فيديوهات" href="https://www.youtube.com/@amoabdelaal" rel="noopener">
+  <span class="badge badge-directory">قناة</span>
+  <h3>قناة AMO على يوتيوب</h3>
+  <p>شورتات وحلقات بتشرح الشغل بالذكاء الاصطناعي وباقة المحتوى خطوة بخطوة.</p>
+  <div class="card-foot"><span class="tags"><span class="tag">يوتيوب</span><span class="tag">فيديوهات</span></span><span class="when">اتحقق ١٩ ديسمبر ٢٠٢٦</span></div>
+</a><a class="card" data-search="جوجل تريندز تشوف الموضوعات اللي الناس بتدور عليها في مصر دلوقتي، بدل ما تخمّن. بحث أفكار محتوى" href="https://trends.google.com/trends/" rel="noopener">
+  <span class="badge badge-directory">أداة</span>
+  <h3>جوجل تريندز</h3>
+  <p>تشوف الموضوعات اللي الناس بتدور عليها في مصر دلوقتي، بدل ما تخمّن.</p>
+  <div class="card-foot"><span class="tags"><span class="tag">بحث</span><span class="tag">أفكار محتوى</span></span><span class="when">اتحقق ١٩ ديسمبر ٢٠٢٦</span></div>
+</a><a class="card" data-search="كانفا بالعربي تصميم صور المنشورات والكاروهات من الموبايل أو الكمبيوتر، بالقوالب العربية. تصميم صور" href="https://www.canva.com/ar/" rel="noopener">
+  <span class="badge badge-directory">أداة</span>
+  <h3>كانفا بالعربي</h3>
+  <p>تصميم صور المنشورات والكاروهات من الموبايل أو الكمبيوتر، بالقوالب العربية.</p>
+  <div class="card-foot"><span class="tags"><span class="tag">تصميم</span><span class="tag">صور</span></span><span class="when">اتحقق ١٩ ديسمبر ٢٠٢٦</span></div>
+</a></div>
+</section></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-name">AMO — محتوى تعليمي عربي، بيتحدّث كل يوم</p>
+    <p class="foot-links"><a href="../service/">باقة المحتوى الشهرية</a> · <a href="../contribute/">إزاي تساهم</a> · <a href="../daily/">دليل الإضافة اليومية</a></p>
+    <p class="foot-note">كل حاجة هنا مكتوبة بالمصري، وبتتحدّث يوميًا.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var head=document.querySelector('.site-head');
+  function onScroll(){ if(!head) return; head.classList.toggle('is-stuck', window.scrollY > 24); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  function norm(s){return (s||'').toLowerCase().replace(/[\u064B-\u0652\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');}
+  var q=document.getElementById('search');
+  if(!q) return;
+  var cards=[].slice.call(document.querySelectorAll('[data-search]'));
+  cards.forEach(function(c){c.setAttribute('data-key',norm(c.getAttribute('data-search')));});
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    cards.forEach(function(c){c.hidden = v && c.getAttribute('data-key').indexOf(v)===-1;});
+  });
+})();
+</script>
+</body>
+</html>
