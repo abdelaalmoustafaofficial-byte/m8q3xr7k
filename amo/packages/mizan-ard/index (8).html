@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزان العرض: قيس منشورك قبل ما تنشر — AMO</title>
+<meta name="description" content="سكربت صغير بيعدّ حروف وكلمات المنشور، ويوريك أول ١٢٠ حرف اللي بتظهر في الفيد، ويقولك ينفع لأي منصة قبل ما تنشر.">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<meta name="theme-color" content="#09162e">
+<link rel="preload" href="../../assets/fonts/cairo-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">روح للمحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../../"><img class="brand-mark" src="../../assets/logo.png" alt="" width="34" height="34"><span>AMO</span></a>
+    <nav class="nav"><a href="../../">الرئيسية</a><a href="../../share/">شارك</a><a href="../../lessons/">الدروس</a><a href="../../templates/">القوالب</a><a href="../../packages/" class="on">الأكواد</a><a href="../../showcase/">أمثلة</a><a href="../../directory/">الدليل</a><a href="../../service/">الخدمة</a></nav>
+  </div>
+</header>
+<main id="main"><section class="wrap article">
+  <nav class="crumbs"><a href="../../">الرئيسية</a> / <a href="../../packages/">كود</a></nav>
+  <h1>ميزان العرض: قيس منشورك قبل ما تنشر</h1>
+  <p class="lede">سكربت صغير بيعدّ حروف وكلمات المنشور، ويوريك أول ١٢٠ حرف اللي بتظهر في الفيد، ويقولك ينفع لأي منصة قبل ما تنشر.</p>
+  <dl class="facts">
+    <div><dt>النوع</dt><dd>كود</dd></div>
+    <div><dt>الوضع</dt><dd>إضافة يومية</dd></div>
+    <div><dt>المستوى</dt><dd>مبتدئ</dd></div>
+    <div><dt>المؤلف</dt><dd>فريق AMO</dd></div>
+    <div><dt>آخر تحديث</dt><dd>١٩ ديسمبر ٢٠٢٦</dd></div>
+  </dl>
+  <div class="tags"><span class="tag">أداة</span><span class="tag">نشر</span><span class="tag">أطوال المنشورات</span></div>
+  <div class="prose"><p>منشور بيتبني كويس وبيتكسر في آخر خطوة: الطول. يا إما بيتقطع في الفيد قبل الجزء المهم، يا إما بيطلع طويل على منصة معينة وانت مش واخد بالك.</p>
+<p>السكربت ده بيقيس قبل النشر، من غير أي مكتبات خارجية.</p>
+<h3>بيقولك إيه</h3>
+<ul><li>عدد الحروف وعدد الكلمات.</li><li>طول أول سطر، وتنبيه لو طويل (ده اللي بيتقطع في الفيد).</li><li>أول ١٢٠ حرف، يعني الجزء اللي الناس بتشوفه قبل «شوف المزيد».</li><li>ينفع ولا لأ على لينكد إن وإنستجرام وإكس، وقد إيه الزيادة لو طويل.</li><li>نسخة مقطوعة عند حد انت تحدده، بتقطع عند آخر مسافة من غير ما تقطع كلمة.</li></ul>
+<h3>طريقة الاستخدام</h3>
+<pre><code>node mizan.mjs namoudhaj.txt</code></pre>
+<p>أو من غير ملف:</p>
+<pre><code>echo "نص المنشور" | node mizan.mjs</code></pre>
+<p>ولو عايز حد معين:</p>
+<pre><code>node mizan.mjs namoudhaj.txt --max=280</code></pre>
+<p>لو النص أطول من الحد، بيطبع نسخة مقطوعة ويرجع بكود ٢، عشان تقدر تستخدمه في سكربت تاني.</p>
+<h3>اختبار سريع</h3>
+<pre><code>node mizan.mjs --self-test</code></pre>
+<p>بيتأكد من عدّ الحروف العربي، وعدّ الكلمات، والقص عند الحد. لو كله تمام بيطبع «تمام» في كل سطر.</p>
+<h3>حدود الأداة</h3>
+<ul><li>بتعدّ الحروف كرموز (code points)، وده الصح مع العربي.</li><li>مش بتعدّ طول الرابط بعد ما المنصة تقصّره، فلو المنشور فيه روابط طويلة، الطول الحقيقي أقل شوية.</li><li>الأرقام اللي فوق هي حدود النص المعروفة للمنصات وقت كتابة الملف. لو منصة غيّرت حدها، عدّله في أول الملف في قائمة <code>LIMITS</code>.</li></ul></div>
+  <div class="files"><h3>ملفات مع القالب</h3><ul><li><a href="../../files/packages/mizan-ard/mizan.mjs">mizan.mjs</a></li><li><a href="../../files/packages/mizan-ard/namoudhaj.txt">namoudhaj.txt</a></li></ul></div>
+  <p class="src">المصدر: داخل المنصة</p>
+</section></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-name">AMO — محتوى تعليمي عربي، بيتحدّث كل يوم</p>
+    <p class="foot-links"><a href="../../service/">باقة المحتوى الشهرية</a> · <a href="../../contribute/">إزاي تساهم</a> · <a href="../../daily/">دليل الإضافة اليومية</a></p>
+    <p class="foot-note">كل حاجة هنا مكتوبة بالمصري، وبتتحدّث يوميًا.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  function norm(s){return (s||'').toLowerCase().replace(/[\u064B-\u0652\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');}
+  var q=document.getElementById('search');
+  if(!q) return;
+  var cards=[].slice.call(document.querySelectorAll('[data-search]'));
+  cards.forEach(function(c){c.setAttribute('data-key',norm(c.getAttribute('data-search')));});
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    cards.forEach(function(c){c.hidden = v && c.getAttribute('data-key').indexOf(v)===-1;});
+  });
+})();
+</script>
+</body>
+</html>
