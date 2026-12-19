@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خط موشن جرافيك: فريمات + مزامنة صوت + مزج — AMO</title>
+<meta name="description" content="تلات سكربتات بتشتغل ورا بعض: واحد بيرسم الفريمات (٣٠ إطار في الثانية بحركة كاميرا)، وواحد بيظبط السكربت على وقفات الصوت الحقيقية، وواحد بيمكس الموسيقى والمؤثرات مع خفض الصوت وقت الكلام.">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<meta name="theme-color" content="#09162e">
+<link rel="preload" href="../../assets/fonts/cairo-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">روح للمحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../../"><img class="brand-mark" src="../../assets/logo.png" alt="" width="34" height="34"><span>AMO</span></a>
+    <nav class="nav"><a href="../../">الرئيسية</a><a href="../../share/">شارك</a><a href="../../lessons/">الدروس</a><a href="../../templates/">القوالب</a><a href="../../packages/" class="on">الأكواد</a><a href="../../showcase/">أمثلة</a><a href="../../directory/">الدليل</a><a href="../../service/">الخدمة</a></nav>
+  </div>
+</header>
+<main id="main"><section class="wrap article">
+  <nav class="crumbs"><a href="../../">الرئيسية</a> / <a href="../../packages/">كود</a></nav>
+  <h1>خط موشن جرافيك: فريمات + مزامنة صوت + مزج</h1>
+  <p class="lede">تلات سكربتات بتشتغل ورا بعض: واحد بيرسم الفريمات (٣٠ إطار في الثانية بحركة كاميرا)، وواحد بيظبط السكربت على وقفات الصوت الحقيقية، وواحد بيمكس الموسيقى والمؤثرات مع خفض الصوت وقت الكلام.</p>
+  <dl class="facts">
+    <div><dt>النوع</dt><dd>كود</dd></div>
+    <div><dt>الوضع</dt><dd>إضافة يومية</dd></div>
+    <div><dt>المستوى</dt><dd>متقدم</dd></div>
+    <div><dt>المؤلف</dt><dd>فريق AMO</dd></div>
+    <div><dt>آخر تحديث</dt><dd>١٩ ديسمبر ٢٠٢٦</dd></div>
+  </dl>
+  <div class="tags"><span class="tag">موشن جرافيك</span><span class="tag">فيديو</span><span class="tag">بايثون</span></div>
+  <div class="prose"><p>تلات سكربتات من إنتاج AMO (نسخة عينة القناة، أسود وذهبي)، مرفوعين زي ما هما من درايف.</p>
+<h3>الترت��ب</h3>
+<ol><li><code>render4.py</code> — بيرسم الفريمات ويصدّرها بسرعة ٣٠ إطار/ثانية مع حركة كاميرا (subframes + shutter). الألوان والخطوط معرّفة في أول الملف.</li><li><code>align_ma.py</code> — بياخد السكربت المكتوب ويظبط كل جملة على الوقفة الحقيقية في ملف الصوت، ويطلع التوقيتات.</li><li><code>audio_ma.py</code> — بيبني المزج: موسيقى خلفية + مؤثرات + خفض تلقائي للموسيقى وقت الكلام (ducking)، بمعدل ٤٨ كيلوهرتز.</li></ol>
+<h3>قبل ما تشغلهم</h3>
+<ul><li>بايثون ٣ مع <code>numpy</code> و<code>Pillow</code>.</li><li>خطوط Cairo + Inter في <code>fonts/</code> (المسارات في أول <code>render4.py</code>).</li><li>ملف الصوت والسيناريو في فولدر <code>ma/</code> زي ما السكربتات متوقعة.</li></ul>
+<h3>الملفات</h3>
+<ul><li><code>render4.py</code> (٢٣.٨ كيلوبايت)</li><li><code>align_ma.py</code> (٦.٦ كيلوبايت)</li><li><code>audio_ma.py</code> (٤.١ كيلوبايت)</li></ul></div>
+  <div class="files"><h3>ملفات مع القالب</h3><ul><li><a href="../../files/packages/video-motion/align_ma.py">align_ma.py</a></li><li><a href="../../files/packages/video-motion/audio_ma.py">audio_ma.py</a></li><li><a href="../../files/packages/video-motion/render4.py">render4.py</a></li></ul></div>
+  <p class="src">المصدر: https://drive.google.com/file/d/1izVBdTYOl5TtGyuTo9wj6qcg1l80wye_/view</p>
+</section></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-name">AMO — محتوى تعليمي عربي، بيتحدّث كل يوم</p>
+    <p class="foot-links"><a href="../../service/">باقة المحتوى الشهرية</a> · <a href="../../contribute/">إزاي تساهم</a> · <a href="../../daily/">دليل الإضافة اليومية</a></p>
+    <p class="foot-note">كل حاجة هنا مكتوبة بالمصري، وبتتحدّث يوميًا.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var head=document.querySelector('.site-head');
+  function onScroll(){ if(!head) return; head.classList.toggle('is-stuck', window.scrollY > 24); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  function norm(s){return (s||'').toLowerCase().replace(/[\u064B-\u0652\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');}
+  var q=document.getElementById('search');
+  if(!q) return;
+  var cards=[].slice.call(document.querySelectorAll('[data-search]'));
+  cards.forEach(function(c){c.setAttribute('data-key',norm(c.getAttribute('data-search')));});
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim());
+    cards.forEach(function(c){c.hidden = v && c.getAttribute('data-key').indexOf(v)===-1;});
+  });
+})();
+</script>
+</body>
+</html>
