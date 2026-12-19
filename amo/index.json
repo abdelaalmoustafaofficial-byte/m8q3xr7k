@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T11:48:11.396Z",
+  "generated_at": "2026-12-19T12:12:37.101Z",
   "counts": {
-    "lesson": 1,
+    "lesson": 15,
     "template": 2,
     "code": 3,
     "showcase": 1,
@@ -24,7 +24,7 @@
       "source_ref": "داخل المنصة",
       "updated_at": "2026-12-19",
       "path": "content/templates/jadwal-30-yom",
-      "url": "/templates/jadwal-30-yom/"
+      "url": "/templates/jadwal-30-yom.html"
     },
     {
       "title": "خط موشن جرافيك: فريمات + مزامنة صوت + مزج",
@@ -42,7 +42,7 @@
       "source_ref": "https://drive.google.com/file/d/1izVBdTYOl5TtGyuTo9wj6qcg1l80wye_/view",
       "updated_at": "2026-12-19",
       "path": "packages/video-motion",
-      "url": "/packages/video-motion/"
+      "url": "/packages/video-motion.html"
     },
     {
       "title": "قبل وبعد: منشور متجر أثاث",
@@ -60,7 +60,7 @@
       "source_ref": "مثال تعليمي داخل المنصة",
       "updated_at": "2026-12-19",
       "path": "content/showcase/qabl-wa-baad-post-athath",
-      "url": "/showcase/qabl-wa-baad-post-athath/"
+      "url": "/showcase/qabl-wa-baad-post-athath.html"
     },
     {
       "title": "كابشنز جاهزة للاستيراد في Buffer — ٣ موجات",
@@ -78,7 +78,7 @@
       "source_ref": "https://drive.google.com/file/d/1S8SR_1sGB-q_pb4mlTG8UKLCzED1Myug/view",
       "updated_at": "2026-12-19",
       "path": "content/templates/kapshenz-buffer",
-      "url": "/templates/kapshenz-buffer/"
+      "url": "/templates/kapshenz-buffer.html"
     },
     {
       "title": "منشور واحد بيبيع: أربع خطوات بالترتيب",
@@ -96,7 +96,7 @@
       "source_ref": "داخل المنصة",
       "updated_at": "2026-12-19",
       "path": "content/lessons/post-wahed-bybi3",
-      "url": "/lessons/post-wahed-bybi3/"
+      "url": "/lessons/post-wahed-bybi3.html"
     },
     {
       "title": "مولّد قوالب بوستات ١٠٨٠×١٣٥٠ — ١٣ فورمة",
@@ -114,7 +114,7 @@
       "source_ref": "https://drive.google.com/file/d/1XsY0XcAp8w0J4Nxz4zWHfP3WkqlzsSgC/view",
       "updated_at": "2026-12-19",
       "path": "packages/post-templates",
-      "url": "/packages/post-templates/"
+      "url": "/packages/post-templates.html"
     },
     {
       "title": "ميزان العرض: قيس منشورك قبل ما تنشر",
@@ -132,7 +132,258 @@
       "source_ref": "داخل المنصة",
       "updated_at": "2026-12-19",
       "path": "packages/mizan-ard",
-      "url": "/packages/mizan-ard/"
+      "url": "/packages/mizan-ard.html"
+    },
+    {
+      "title": "إيميلك طويل والمطلوب مش واضح؟ خلّيه ٣ سطور",
+      "slug": "email-3-sotour",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "إيميل",
+        "كتابة مهنية",
+        "الذكاء الاصطناعي"
+      ],
+      "summary": "بتطوّل في الإيميل ومش واضح عايز من اللي بيقراه إيه؟",
+      "source_ref": "https://youtu.be/DyAu0BCFRDU",
+      "updated_at": "2026-12-18",
+      "path": "content/lessons/email-3-sotour",
+      "url": "/lessons/email-3-sotour.html"
+    },
+    {
+      "title": "الدليل الكامل لتنفيذ ٧ مهام يومية بالذكاء الاصطناعي من الصفر",
+      "slug": "7-maham-yomiyya",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "متوسط",
+      "author": "AMO Studio",
+      "tags": [
+        "مهام يومية",
+        "الذكاء الاصطناعي",
+        "دليل شامل"
+      ],
+      "summary": "لو الذكاء الاصطناعي بيطلعلك كلام عام ومش مفيد، المشكلة مش في الأداة، المشكلة في الطريقة.",
+      "source_ref": "https://youtu.be/K3QcKMUOPLU",
+      "updated_at": "2026-12-16",
+      "path": "content/lessons/7-maham-yomiyya",
+      "url": "/lessons/7-maham-yomiyya.html"
+    },
+    {
+      "title": "جدول المحتوى بيطلع عام؟ اطلب ٤ خانات",
+      "slug": "jadwal-4-khanat",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "جدول محتوى",
+        "تخطيط",
+        "سوشيال ميديا"
+      ],
+      "summary": "بتطلب جدول محتوى لشهر وبتاخد أفكار عامة؟",
+      "source_ref": "https://youtu.be/mCP-d-izRT4",
+      "updated_at": "2026-12-16",
+      "path": "content/lessons/jadwal-4-khanat",
+      "url": "/lessons/jadwal-4-khanat.html"
+    },
+    {
+      "title": "مهامك اليومية كنظام… مش شات بيرد ردود طويلة",
+      "slug": "mahamak-nizam",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "نظام عمل",
+        "إنتاجية",
+        "الذكاء الاصطناعي"
+      ],
+      "summary": "بتستخدم الذكاء الاصطناعي كشات؟ سيبك من الردود الطويلة المتكررة.",
+      "source_ref": "https://youtu.be/skKg22MsF00",
+      "updated_at": "2026-12-16",
+      "path": "content/lessons/mahamak-nizam",
+      "url": "/lessons/mahamak-nizam.html"
+    },
+    {
+      "title": "إيميل طويل؟ استخرج ٣ حاجات بس",
+      "slug": "email-3-hagat",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "إيميل",
+        "تنظيم الشغل",
+        "تلخيص"
+      ],
+      "summary": "الإيميل الطويل بيضيّع منك المطلوب.",
+      "source_ref": "https://youtu.be/A9nWIzVTxTM",
+      "updated_at": "2026-11-27",
+      "path": "content/lessons/email-3-hagat",
+      "url": "/lessons/email-3-hagat.html"
+    },
+    {
+      "title": "رسالة محترمة لعميلك… اكتبها بهدوء",
+      "slug": "resala-mohtarma",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "خدمة العملاء",
+        "تواصل مهني",
+        "إيميل"
+      ],
+      "summary": "الرسالة محتاجة نبرة محترمة.",
+      "source_ref": "https://youtu.be/APGpwMmXpy0",
+      "updated_at": "2026-11-27",
+      "path": "content/lessons/resala-mohtarma",
+      "url": "/lessons/resala-mohtarma.html"
+    },
+    {
+      "title": "مصطلح صعب؟ خلّيه جملة تفهمها",
+      "slug": "mostalah-saab",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "مصطلحات",
+        "تعلّم",
+        "تبسيط"
+      ],
+      "summary": "مصطلح صعب وقع قدامك؟",
+      "source_ref": "https://youtu.be/8OUC2SEBsNE",
+      "updated_at": "2026-11-27",
+      "path": "content/lessons/mostalah-saab",
+      "url": "/lessons/mostalah-saab.html"
+    },
+    {
+      "title": "عميل بيقولك غالي؟ اطلب ٣ ردود واختار",
+      "slug": "3-roddod",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "بيع",
+        "تسعير",
+        "خدمة العملاء"
+      ],
+      "summary": "عميلك قال غالي؟",
+      "source_ref": "https://youtu.be/pZwUKND1En0",
+      "updated_at": "2026-11-24",
+      "path": "content/lessons/3-roddod",
+      "url": "/lessons/3-roddod.html"
+    },
+    {
+      "title": "قبل ما تبعت أي رد مولّد… وقفة",
+      "slug": "waqfa-qabl-any-rad",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "مراجعة",
+        "خدمة العملاء",
+        "الذكاء الاصطناعي"
+      ],
+      "summary": "فيه خطوة واحدة لازم تعملها قبل ما تبعت أي رد لعميلك. شوفها في الفيديو.",
+      "source_ref": "https://youtu.be/t5zWCpxfePY",
+      "updated_at": "2026-11-24",
+      "path": "content/lessons/waqfa-qabl-any-rad",
+      "url": "/lessons/waqfa-qabl-any-rad.html"
+    },
+    {
+      "title": "أول ٣ ثواني… حضّرها قبل أي حاجة",
+      "slug": "awel-3-thawany",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "صناعة محتوى",
+        "فيديو",
+        "شورتس"
+      ],
+      "summary": "أول ٣ ثواني.",
+      "source_ref": "https://youtu.be/I5MH0JijZkU",
+      "updated_at": "2026-11-23",
+      "path": "content/lessons/awel-3-thawany",
+      "url": "/lessons/awel-3-thawany.html"
+    },
+    {
+      "title": "الغرور بيضيّع شغلك",
+      "slug": "ghoroor",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "تطوير الذات",
+        "مهارات مهنية"
+      ],
+      "summary": "الغرور مش بيخليك تبين أقوى.",
+      "source_ref": "https://youtu.be/0i_4RBTSgVc",
+      "updated_at": "2026-11-21",
+      "path": "content/lessons/ghoroor",
+      "url": "/lessons/ghoroor.html"
+    },
+    {
+      "title": "خلّي المساعد يفكّرك باللي نسيته",
+      "slug": "el-mosaed-yefakkarek",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "تنظيم الشغل",
+        "إنتاجية",
+        "مساعد"
+      ],
+      "summary": "حاجة نسيتها ومحتاجها؟",
+      "source_ref": "https://youtu.be/tV5JmFbV5pQ",
+      "updated_at": "2026-11-20",
+      "path": "content/lessons/el-mosaed-yefakkarek",
+      "url": "/lessons/el-mosaed-yefakkarek.html"
+    },
+    {
+      "title": "اعتذار لمديرك… مكتوب صح",
+      "slug": "etizar-le-modirek",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "AMO Studio",
+      "tags": [
+        "اعتذار احترافي",
+        "تواصل مهني",
+        "إيميل"
+      ],
+      "summary": "الاعتذار اللي بيتكتب على السريع بيبان غلط.",
+      "source_ref": "https://youtu.be/mKWLFsIU8uQ",
+      "updated_at": "2026-11-18",
+      "path": "content/lessons/etizar-le-modirek",
+      "url": "/lessons/etizar-le-modirek.html"
+    },
+    {
+      "title": "اعمل Moodboard احترافي في دقايق بـ Claude",
+      "slug": "moodboard-claude",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "متوسط",
+      "author": "AMO Studio",
+      "tags": [
+        "موود بورد",
+        "Claude",
+        "تصميم"
+      ],
+      "summary": "فيديو من قناة AMO: طريقة عمل Moodboard احترافي في دقايق باستخدام Claude.",
+      "source_ref": "https://youtu.be/uljZvGmboqk",
+      "updated_at": "2026-11-17",
+      "path": "content/lessons/moodboard-claude",
+      "url": "/lessons/moodboard-claude.html"
     }
   ]
 }
