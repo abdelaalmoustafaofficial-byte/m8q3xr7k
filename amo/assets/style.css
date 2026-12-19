@@ -67,6 +67,13 @@ main{padding-top:62px}
 .nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
 .nav a.on{color:#fff;background:var(--coral);box-shadow:0 8px 20px rgba(255,84,72,.35)}
 .head-cta{display:none}
+@media(max-width:899px){
+  .head-in{flex-wrap:wrap;row-gap:6px;padding-block:9px}
+  .nav{order:3;width:100%;flex:1 1 100%;overflow:visible;flex-wrap:wrap;gap:2px;-webkit-mask-image:none;mask-image:none}
+  .nav a{font-size:13.5px;padding:4px 8px}
+  main{padding-top:96px}
+  .has-hero main{padding-top:0}
+}
 @media(min-width:900px){.nav{overflow:visible;-webkit-mask-image:none;mask-image:none}.nav a{padding:7px 9px;font-size:.9rem}}
 @media(min-width:1200px){.nav a{padding:7px 11px;font-size:var(--fs-sm)}}
 
