@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-19T10:43:33.146Z",
+  "counts": {
+    "lesson": 1,
+    "template": 1,
+    "code": 1,
+    "showcase": 1,
+    "directory": 3
+  },
+  "items": [
+    {
+      "title": "جدول محتوى ٣٠ يوم بأربع خانات",
+      "slug": "jadwal-30-yom",
+      "type": "template",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "فريق AMO",
+      "tags": [
+        "تخطيط",
+        "جدول محتوى",
+        "سوشيال ميديا"
+      ],
+      "summary": "ملف جاهز تكتب فيه شهر كامل: اليوم والمنصة، الفكرة المحددة، الهوك، والخطوة الجاية. أربع خانات بس، وكل صف فكرة واحدة.",
+      "source_ref": "داخل المنصة",
+      "updated_at": "2026-12-19",
+      "path": "content/templates/jadwal-30-yom",
+      "url": "/templates/jadwal-30-yom/"
+    },
+    {
+      "title": "قبل وبعد: منشور متجر أثاث",
+      "slug": "qabl-wa-baad-post-athath",
+      "type": "showcase",
+      "mode": "showcase_view",
+      "level": "متوسط",
+      "author": "فريق AMO",
+      "tags": [
+        "قبل وبعد",
+        "إعادة كتابة",
+        "متاجر"
+      ],
+      "summary": "منشور عرض عادي، وإعادة كتابته بنفس المنتج ونفس السعر. إيه اللي اتغير في كل سطر وليه.",
+      "source_ref": "مثال تعليمي داخل المنصة",
+      "updated_at": "2026-12-19",
+      "path": "content/showcase/qabl-wa-baad-post-athath",
+      "url": "/showcase/qabl-wa-baad-post-athath/"
+    },
+    {
+      "title": "منشور واحد بيبيع: أربع خطوات بالترتيب",
+      "slug": "post-wahed-bybi3",
+      "type": "lesson",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "فريق AMO",
+      "tags": [
+        "كتابة المحتوى",
+        "منشورات",
+        "متاجر"
+      ],
+      "summary": "ليه منشور بيتقري لآخره ومنشور تاني الناس بتعدي عليه؟ أربع خطوات تكتب بيهم منشور بيبيع، من غير مبالغة ومن غير أرقام مخترعة.",
+      "source_ref": "داخل المنصة",
+      "updated_at": "2026-12-19",
+      "path": "content/lessons/post-wahed-bybi3",
+      "url": "/lessons/post-wahed-bybi3/"
+    },
+    {
+      "title": "ميزان العرض: قيس منشورك قبل ما تنشر",
+      "slug": "mizan-ard",
+      "type": "code",
+      "mode": "creator_daily",
+      "level": "مبتدئ",
+      "author": "فريق AMO",
+      "tags": [
+        "أداة",
+        "نشر",
+        "أطوال المنشورات"
+      ],
+      "summary": "سكربت صغير بيعدّ حروف وكلمات المنشور، ويوريك أول ١٢٠ حرف اللي بتظهر في الفيد، ويقولك ينفع لأي منصة قبل ما تنشر.",
+      "source_ref": "داخل المنصة",
+      "updated_at": "2026-12-19",
+      "path": "packages/mizan-ard",
+      "url": "/packages/mizan-ard/"
+    }
+  ]
+}
