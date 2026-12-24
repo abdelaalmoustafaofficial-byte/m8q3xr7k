@@ -1,0 +1,6 @@
+/packages/ /service/ 301
+/packages /service/ 301
+/services/* /service/ 301
+/work/* /showcase/ 301
+/about/* / 301
+/contact/* / 301
