@@ -4,3 +4,9 @@
 /work/* /showcase/ 301
 /about/* / 301
 /contact/* / 301
+/packages/video-motion/ /codes/video-motion/ 301
+/packages/video-motion /codes/video-motion/ 301
+/packages/post-templates/ /codes/post-templates/ 301
+/packages/post-templates /codes/post-templates/ 301
+/packages/mizan-ard/ /codes/mizan-ard/ 301
+/packages/mizan-ard /codes/mizan-ard/ 301
