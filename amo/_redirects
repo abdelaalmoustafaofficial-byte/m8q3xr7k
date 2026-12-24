@@ -3,6 +3,8 @@
 /services/* /service/ 301
 /showcase/ /work/ 301
 /showcase /work/ 301
+/showcase/qabl-wa-baad-post-athath/ /work/ 301
+/showcase/qabl-wa-baad-post-athath /work/ 301
 /about/* / 301
 /contact/* / 301
 /packages/video-motion/ /codes/video-motion/ 301
