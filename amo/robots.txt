@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /m8q3xr7k/amo/
+Allow: /
 
-Sitemap: https://abdelaalmoustafaofficial-byte.github.io/m8q3xr7k/amo/sitemap.xml
+Sitemap: https://amo-studio.pages.dev/sitemap.xml
