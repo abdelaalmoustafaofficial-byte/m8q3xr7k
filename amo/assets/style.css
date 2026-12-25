@@ -280,3 +280,8 @@ main{padding-top:62px}
 .vcard p{margin:0 0 12px;color:var(--muted)}
 .vcard .card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--muted)}
 @media (min-width:900px){.grid-video{grid-template-columns:1fr 1fr}}
+
+/* restored long-form lessons: code template blocks */
+.prose pre[dir="rtl"]{direction:rtl;text-align:right}
+.copy-btn{margin-top:10px;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:inherit;font-size:.9rem;cursor:pointer;color:var(--navy)}
+.copy-btn:hover{border-color:var(--coral);color:var(--coral)}
