@@ -16,9 +16,7 @@
 /packages/mizan-ard/ /codes/mizan-ard/ 301
 /packages/mizan-ard /codes/mizan-ard/ 301
 
-# /about/ has no page yet: keep it on the home page until it is rebuilt
-/about/* / 301
-
+# /about/ is a real page now
 # /contact/ is a real page now
 /contact /contact/ 301
 
