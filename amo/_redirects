@@ -13,3 +13,6 @@
 /packages/post-templates /codes/post-templates/ 301
 /packages/mizan-ard/ /codes/mizan-ard/ 301
 /packages/mizan-ard /codes/mizan-ard/ 301
+/amo/ /amo/ 200
+/amo/sitemap.xml /amo/sitemap.xml 200
+/amo/* /:splat 301
