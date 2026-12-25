@@ -1,4 +1,7 @@
+# Google verification file: serve the .html path with 200 (Pages clean URLs strip .html)
 /google629b8580e9685ba7.html /google629b8580e9685ba7 200
+
+# legacy package / service paths
 /packages/ /service/ 301
 /packages /service/ 301
 /services/* /service/ 301
@@ -6,11 +9,21 @@
 /showcase /work/ 301
 /showcase/qabl-wa-baad-post-athath/ /work/ 301
 /showcase/qabl-wa-baad-post-athath /work/ 301
-/about/* / 301
-/contact/* / 301
 /packages/video-motion/ /codes/video-motion/ 301
 /packages/video-motion /codes/video-motion/ 301
 /packages/post-templates/ /codes/post-templates/ 301
 /packages/post-templates /codes/post-templates/ 301
 /packages/mizan-ard/ /codes/mizan-ard/ 301
 /packages/mizan-ard /codes/mizan-ard/ 301
+
+# /about/ has no page yet: keep it on the home page until it is rebuilt
+/about/* / 301
+
+# /contact/ is a real page now
+/contact /contact/ 301
+
+# old platform URLs -> same path on the site
+/amo/tasks/* /amo/ 301
+/amo/ /amo/ 200
+/amo/sitemap.xml /amo/sitemap.xml 200
+/amo/* /:splat 301
