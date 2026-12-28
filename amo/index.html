@@ -44,6 +44,9 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 .nav-links a:hover{color:var(--ink);background:var(--surface)}
 .nav .btn{min-height:46px;padding:9px 20px;margin-inline-start:auto}
 .nav-links + .btn{margin-inline-start:0}
+.lang{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.04em;color:var(--ink);text-decoration:none;margin-inline-start:8px}
+.lang:hover{background:var(--surface)}
+@media(max-width:600px){.lang{padding:7px 11px;min-height:40px;font-size:.84rem;margin-inline-start:0}}
 @media(max-width:920px){.nav-links{display:none}.logo small{display:none}.logo{font-size:1.05rem}.nav .btn{padding:8px 16px;font-size:.94rem;white-space:nowrap}}
 
 /* Hero */
@@ -286,7 +289,7 @@ footer{background:var(--navy);color:#c9d6ea;padding:44px 0 112px}
 @media(max-width:900px){header nav{display:none}.hero-grid,.store,.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.hero{padding:58px 0}section{padding:58px 0}.steps{grid-template-columns:1fr}.store{padding:34px 24px}.actions .btn{width:100%}.nav .btn{width:auto;padding:10px 14px;white-space:nowrap;font-size:.92rem}.brand small{white-space:nowrap}#amo-agent-widget{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom))}#amo-agent-panel{width:100%;height:min(640px,calc(100dvh - 24px))}#amo-agent-launcher{margin-inline-start:auto}}
 </style>
-<link rel="canonical" href="https://amo-studio.pages.dev/"><link rel="icon" type="image/png" href="/assets/favicon.png"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="AMO Studio"><meta property="og:url" content="https://amo-studio.pages.dev/"><meta property="og:image" content="https://amo-studio.pages.dev/assets/logo.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://amo-studio.pages.dev/#org","name":"AMO Studio","url":"https://amo-studio.pages.dev/","logo":{"@type":"ImageObject","url":"https://amo-studio.pages.dev/assets/logo.png"},"image":"https://amo-studio.pages.dev/assets/logo.png","sameAs":["https://linkedin.com/company/amo-studio-cairo","https://behance.net/gallery/260445639"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"WebSite","@id":"https://amo-studio.pages.dev/#website","name":"AMO Studio","url":"https://amo-studio.pages.dev/","inLanguage":"ar","publisher":{"@id":"https://amo-studio.pages.dev/#org"}}]}</script>
+<link rel="canonical" href="https://amo-studio.pages.dev/"><link rel="alternate" hreflang="ar-EG" href="https://amo-studio.pages.dev/"><link rel="alternate" hreflang="en" href="https://amo-studio.pages.dev/en/"><link rel="alternate" hreflang="x-default" href="https://amo-studio.pages.dev/"><link rel="icon" type="image/png" href="/assets/favicon.png"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="AMO Studio"><meta property="og:url" content="https://amo-studio.pages.dev/"><meta property="og:image" content="https://amo-studio.pages.dev/assets/logo.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://amo-studio.pages.dev/#org","name":"AMO Studio","url":"https://amo-studio.pages.dev/","logo":{"@type":"ImageObject","url":"https://amo-studio.pages.dev/assets/logo.png"},"image":"https://amo-studio.pages.dev/assets/logo.png","sameAs":["https://linkedin.com/company/amo-studio-cairo","https://behance.net/gallery/260445639"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"WebSite","@id":"https://amo-studio.pages.dev/#website","name":"AMO Studio","url":"https://amo-studio.pages.dev/","inLanguage":"ar","publisher":{"@id":"https://amo-studio.pages.dev/#org"}}]}</script>
 </head>
 <body>
 
@@ -304,6 +307,7 @@ footer{background:var(--navy);color:#c9d6ea;padding:44px 0 112px}
       <a href="#ecosystem">المنظومة</a>
       <a href="#faq">أسئلة</a>
     </nav>
+    <a class="lang" href="/en/" hreflang="en" lang="en" title="English edition">EN</a>
     <a class="btn btn-coral" href="#quote">ابدأ بـ25$</a>
   </div>
 </header>
