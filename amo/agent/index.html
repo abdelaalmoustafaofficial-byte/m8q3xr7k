@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مساعد AMO</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#fff7ec;color:#0E223D;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;display:flex;flex-direction:column}
+#log{flex:1;min-height:0;overflow-y:auto;padding:16px 14px 8px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.msg{max-width:86%;padding:10px 13px;border-radius:16px;line-height:1.65;font-size:15px;overflow-wrap:anywhere;white-space:pre-wrap;align-self:flex-start;background:#EADFCB;color:#0E223D;border-bottom-right-radius:5px}
+.msg.me{align-self:flex-end;background:#ff5448;color:#fff;border-bottom-left-radius:5px;border-bottom-right-radius:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:8px 14px 2px;flex:none}
+.chip{border:1px solid rgba(14,34,61,.25);background:#fff;color:#0E223D;border-radius:999px;padding:7px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+.chip:hover{border-color:#ff5448;color:#ff5448}
+form{display:flex;gap:8px;padding:10px 14px;flex:none}
+input{flex:1;min-width:0;border:1px solid rgba(14,34,61,.25);border-radius:14px;padding:11px 13px;font:inherit;font-size:15px;background:#fff;color:#0E223D;outline:none}
+input:focus{border-color:#ff5448;box-shadow:0 0 0 3px rgba(255,84,72,.18)}
+#send{background:#ff5448;color:#fff;border:0;border-radius:14px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer}
+#send:disabled{opacity:.55;cursor:wait}
+footer{flex:none;padding:0 14px 14px}
+.cta{display:flex;gap:8px}
+.cta a{flex:1;min-width:0;text-align:center;text-decoration:none;padding:10px 6px;border-radius:13px;font-size:14px;font-weight:700;overflow-wrap:anywhere}
+.primary{background:#0E223D;color:#FFF3E4}
+.secondary{background:transparent;color:#0E223D;border:1px solid rgba(14,34,61,.4)}
+.honest{font-size:11.5px;line-height:1.6;color:rgba(14,34,61,.65);text-align:center;margin:9px 2px 0}
+.typing{display:flex;gap:5px;align-items:center;padding:14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#0E223D;opacity:.35;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}
+.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-4px);opacity:.9}}
+</style>
+</head>
+<body>
+<div id="log" aria-live="polite"><div class="msg">جرّبني هنا، واسأل عن الخدمات والأسعار وطريقة الطلب.</div></div>
+<div class="chips">
+  <button type="button" class="chip">الخدمات</button>
+  <button type="button" class="chip">الأسعار</button>
+  <button type="button" class="chip">أجرّب إزاي؟</button>
+  <button type="button" class="chip">أطلب إزاي؟</button>
+</div>
+<form id="form">
+  <input id="q" type="text" placeholder="اكتب سؤالك هنا" autocomplete="off" aria-label="اكتب سؤالك هنا">
+  <button id="send" type="submit">إرسال</button>
+</form>
+<footer>
+  <div class="cta">
+    <a class="primary" href="https://abd-elaal.nzmly.com/l/amo-agent" target="_blank" rel="noopener">اطلب عرض سعر</a>
+    <a class="secondary" href="https://amo-studio.pages.dev" target="_blank" rel="noopener">زور AMO Studio</a>
+  </div>
+  <p class="honest">ردود تجريبية مبنية على معلومات مضبوطة، والتخصيص الكامل بعد الطلب.</p>
+</footer>
+<script>
+(function(){
+  var log=document.getElementById("log"),form=document.getElementById("form"),q=document.getElementById("q"),sendBtn=document.getElementById("send"),busy=false;
+  function scrollDown(){log.scrollTo({top:log.scrollHeight,behavior:"smooth"});}
+  function add(text,cls){var d=document.createElement("div");d.className="msg "+(cls||"");d.textContent=text;log.appendChild(d);scrollDown();return d;}
+  async function ask(v){
+    v=(v||"").trim(); if(!v||busy) return;
+    busy=true; sendBtn.disabled=true; add(v,"me");
+    var t=add("","typing"); t.innerHTML="<i></i><i></i><i></i>";
+    try{
+      var r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message:v})});
+      var d=await r.json();
+      t.remove();
+      add(d.reply||"مش قادر أرد دلوقتي، جرّب تاني بعد شوية.","bot");
+    }catch(e){
+      t.remove(); add("حصلت مشكلة في الاتصال، جرّب تاني بعد شوية.","bot");
+    }
+    busy=false; sendBtn.disabled=false; q.focus(); scrollDown();
+  }
+  form.addEventListener("submit",function(e){e.preventDefault();var v=q.value;q.value="";ask(v);});
+  document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){ask(c.textContent);});});
+})();
+</script>
+</body>
+</html>
