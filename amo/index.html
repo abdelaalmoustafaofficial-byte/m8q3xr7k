@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0b1e3a;--navy2:#12294d;--coral:#ff5a4e;--coral-d:#d93a31;
+  --navy:#0b1e3a;--navy2:#12294d;--coral:#ff5448;--coral-d:#e04236;
   --cream:#fff3e4;--bg:#fff;--surface:#f3f6fb;--ink:#14213a;--muted:#54657e;
-  --line:#dfe7f1;--ok:#0b7d57;--radius:6px;--shadow:0 10px 28px rgba(11,30,58,.10);
+  --line:#dfe7f1;--ok:#0b7d57;--radius:16px;--shadow:0 10px 28px rgba(11,30,58,.10);
 }
 @media(prefers-color-scheme:dark){
   :root{--bg:#071326;--surface:#0d2142;--ink:#eef3fb;--muted:#a9bad1;--line:#1e355b;--cream:#152c52;--shadow:0 22px 50px rgba(0,0,0,.5)}
@@ -45,6 +45,9 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 .nav .btn{min-height:46px;padding:9px 20px;margin-inline-start:auto}
 .nav-links + .btn{margin-inline-start:0}
 @media(max-width:920px){.nav-links{display:none}.logo small{display:none}.logo{font-size:1.05rem}.nav .btn{padding:8px 16px;font-size:.94rem;white-space:nowrap}}
+.lang{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.04em;color:var(--ink);text-decoration:none;transition:background .15s}
+.lang:hover{background:var(--surface)}
+@media(max-width:600px){.lang{min-height:40px;padding:7px 11px;font-size:.84rem}}
 
 /* Hero */
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
@@ -59,6 +62,8 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 .lead{font-size:1.14rem;color:#c9d6ea;margin:0 0 28px;max-width:35em}
 .lead b{color:#fff}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.cta-link{margin:14px 0 0;font-weight:700}
+.cta-link a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .points{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;color:#c9d6ea;font-weight:700;font-size:.95rem}
 .points span::before{content:"✓";color:var(--coral);font-weight:900;margin-inline-end:7px}
 
@@ -274,6 +279,8 @@ footer{background:var(--navy);color:#c9d6ea;padding:44px 0 112px}
 #amo-agent-launcher{background:linear-gradient(135deg,#071426,#122b52 62%,#1a3d6e);border:1px solid rgba(126,231,255,.45);padding:8px 16px 8px 10px;box-shadow:0 18px 42px rgba(7,20,38,.42),0 0 0 4px rgba(255,107,87,.14);transition:transform .2s ease,box-shadow .2s ease}
 #amo-agent-launcher:hover{transform:translateY(-2px);box-shadow:0 22px 48px rgba(7,20,38,.48),0 0 24px rgba(53,208,255,.28)}
 #amo-agent-launcher:focus-visible{outline:3px solid #7ee7ff;outline-offset:3px}
+.amo-agent-wa{display:flex;align-items:center;justify-content:center;margin:0 14px 10px;padding:10px 16px;border-radius:16px;background:#25d366;color:#fff;font-weight:800;font-size:.92rem;text-decoration:none;flex:none}
+.amo-agent-wa:hover{background:#1eb457;color:#fff}
 .amo-agent-badge{display:grid;place-items:center;width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#1d4678,#071426 72%);border:1.5px solid rgba(255,107,87,.85);box-shadow:inset 0 0 14px rgba(53,208,255,.28)}
 .amo-mark{width:40px;height:40px;display:block}
 .amo-agent-launcher-text{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15;text-align:start}
@@ -284,12 +291,12 @@ footer{background:var(--navy);color:#c9d6ea;padding:44px 0 112px}
 @media(max-width:600px){.amo-agent-badge{width:42px;height:42px;flex-basis:42px}.amo-mark{width:37px;height:37px}}
 
 @media(max-width:900px){header nav{display:none}.hero-grid,.store,.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.hero{padding:58px 0}section{padding:58px 0}.steps{grid-template-columns:1fr}.store{padding:34px 24px}.actions .btn{width:100%}.nav .btn{width:auto;padding:10px 14px;white-space:nowrap;font-size:.92rem}.brand small{white-space:nowrap}#amo-agent-widget{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom))}#amo-agent-panel{width:100%;height:min(640px,calc(100dvh - 24px))}#amo-agent-launcher{margin-inline-start:auto}}
+@media(max-width:600px){.hero{padding:58px 0}section{padding:58px 0}.steps{grid-template-columns:1fr}.store{padding:34px 24px}.actions .btn{width:100%}.nav .btn{width:auto;padding:10px 14px;white-space:nowrap;font-size:.92rem}.brand small{white-space:nowrap}#amo-agent-widget{left:12px;right:12px;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}#amo-agent-panel{width:100%;height:min(640px,calc(100dvh - 24px))}#amo-agent-launcher{margin-inline-start:auto}}
 </style>
 <link rel="canonical" href="https://amo-studio.pages.dev/">
-<link rel="alternate" hreflang="ar" href="https://amo-studio.pages.dev/">
+<link rel="alternate" hreflang="ar-EG" href="https://amo-studio.pages.dev/">
 <link rel="alternate" hreflang="en" href="https://amo-studio.pages.dev/en/">
-<link rel="alternate" hreflang="x-default" href="https://amo-studio.pages.dev/"><link rel="icon" type="image/png" href="/assets/favicon.png"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="AMO Studio"><meta property="og:url" content="https://amo-studio.pages.dev/"><meta property="og:image" content="https://amo-studio.pages.dev/assets/logo.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://amo-studio.pages.dev/#org","name":"AMO Studio","url":"https://amo-studio.pages.dev/","logo":{"@type":"ImageObject","url":"https://amo-studio.pages.dev/assets/logo.png"},"image":"https://amo-studio.pages.dev/assets/logo.png","sameAs":["https://linkedin.com/company/amo-studio-cairo","https://behance.net/gallery/260445639"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"WebSite","@id":"https://amo-studio.pages.dev/#website","name":"AMO Studio","url":"https://amo-studio.pages.dev/","inLanguage":"ar","publisher":{"@id":"https://amo-studio.pages.dev/#org"}}]}</script>
+<link rel="alternate" hreflang="x-default" href="https://amo-studio.pages.dev/"><link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="AMO Studio"><meta property="og:url" content="https://amo-studio.pages.dev/"><meta property="og:image" content="https://amo-studio.pages.dev/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://amo-studio.pages.dev/#org","name":"AMO Studio","url":"https://amo-studio.pages.dev/","logo":{"@type":"ImageObject","url":"https://amo-studio.pages.dev/assets/logo.png"},"image":"https://amo-studio.pages.dev/assets/logo.png","sameAs":["https://linkedin.com/company/amo-studio-cairo","https://behance.net/gallery/260445639"],"areaServed":{"@type":"Country","name":"مصر"}},{"@type":"WebSite","@id":"https://amo-studio.pages.dev/#website","name":"AMO Studio","url":"https://amo-studio.pages.dev/","inLanguage":"ar","publisher":{"@id":"https://amo-studio.pages.dev/#org"}}]}</script>
 
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -304,7 +311,7 @@ setTimeout(go,3500);})();
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="AMO Studio">
-      <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="7" width="16" height="12" rx="4" fill="#fff"/><circle cx="9.2" cy="13" r="1.7" fill="#0b1e3a"/><circle cx="14.8" cy="13" r="1.7" fill="#0b1e3a"/><path d="M12 7V4" stroke="#ff5a4e" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="3.4" r="1.6" fill="#ff5a4e"/></svg></span>
+      <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetH"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetH)" fill="none" stroke="#ff5448" stroke-width="48" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></span>
       <span>AMO Studio<small>محتوى عربي بيحرّك العميل، مش بيملأ الصفحة</small></span>
     </a>
     <nav class="nav-links" aria-label="أقسام الصفحة">
@@ -315,7 +322,7 @@ setTimeout(go,3500);})();
       <a href="#ecosystem">المنظومة</a>
       <a href="#faq">أسئلة</a>
     </nav>
-    <a class="btn btn-coral" href="#quote">ابدأ بـ25$</a>
+    <a class="lang" href="/en/" hreflang="en" lang="en" title="English edition">EN</a>
   </div>
 </header>
 
@@ -330,8 +337,8 @@ setTimeout(go,3500);})();
         <p class="lead">بيدخل يقارن بينك وبين غيرك، يلاقي آخر منشور من شهرين، فيقفل ويمشي للي صفحته عايشة. مش عشان منتجك وحش — عشان مفيش حاجة قالتله «إحنا موجودين، وده مكانك». <b>إحنا بنقفل الفجوة دي بأسبوع واحد حقيقي من منتجاتك بـ25 دولار، تنشره وتحكم عليه بنفسك، قبل ما تدفع في شهر كامل.</b></p>
         <div class="ctas">
           <a class="btn btn-coral" href="#quote">جرّب أسبوع على منتجاتي — 25$</a>
-          <a class="btn btn-ghost" href="#compare">شوف السوق بيبيع إيه الأول</a>
         </div>
+        <p class="cta-link"><a href="#compare">شوف السوق بيبيع إيه الأول</a></p>
         <div class="points">
           <span>الـ25 تتخصم من الشهر بالكامل</span>
           <span>صفحتك وباسوردك في إيدك</span>
@@ -698,7 +705,7 @@ setTimeout(go,3500);})();
   <div class="wrap">
     <div class="foot">
       <a class="logo" href="#top">
-        <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="7" width="16" height="12" rx="4" fill="#fff"/><circle cx="9.2" cy="13" r="1.7" fill="#0b1e3a"/><circle cx="14.8" cy="13" r="1.7" fill="#0b1e3a"/><path d="M12 7V4" stroke="#ff5a4e" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="3.4" r="1.6" fill="#ff5a4e"/></svg></span>
+        <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetF"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetF)" fill="none" stroke="#ff5448" stroke-width="48" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></span>
         <span>AMO Studio</span>
       </a>
       <nav class="foot-links" aria-label="روابط الموقع">
@@ -807,11 +814,12 @@ document.getElementById('copyBtn').addEventListener('click',function(){
   }
 });
 </script>
-<a href="https://wa.me/201064723739" target="_blank" rel="noopener" style="position:fixed;right:16px;bottom:76px;z-index:9998;background:#25D366;color:#fff;padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.25)">واتساب</a><div id="amo-agent-widget" class="is-closed">
-<button id="amo-agent-launcher" type="button" aria-expanded="false" aria-controls="amo-agent-panel" aria-label="فتح AMO Agent"><span class="amo-agent-badge" aria-hidden="true"><svg class="amo-mark" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetA"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetA)" fill="none" stroke="#ff5448" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></span><span class="amo-agent-launcher-text"><b>AMO Agent</b><small>اسأل AMO</small></span><i aria-hidden="true"></i></button>
-<section id="amo-agent-panel" role="dialog" aria-label="AMO Agent — وكيل محادثة AMO Studio" hidden>
-<div class="amo-agent-head"><div class="amo-agent-mark" aria-hidden="true"><svg class="amo-mark" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetB"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetB)" fill="none" stroke="#ff5448" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></div><div class="amo-agent-title"><b>AMO Agent</b><small>مساعدك داخل الموقع</small></div><div class="amo-agent-actions"><button id="amo-agent-minimize" type="button" aria-label="تصغير AMO Agent" title="تصغير">−</button><button id="amo-agent-close" type="button" aria-label="إغلاق AMO Agent" title="إغلاق">×</button></div></div>
-<iframe id="amo-agent-frame" data-src="https://amo-agent.abdelaalmoustafaofficial.workers.dev/?v=20261224b" title="AMO Agent — وكيل محادثة AMO Studio" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="clipboard-write"></iframe>
+<div id="amo-agent-widget" class="is-closed">
+<button id="amo-agent-launcher" type="button" aria-expanded="false" aria-controls="amo-agent-panel" aria-label="فتح مساعد AMO"><span class="amo-agent-badge" aria-hidden="true"><svg class="amo-mark" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetA"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetA)" fill="none" stroke="#ff5448" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></span><span class="amo-agent-launcher-text"><b>مساعد AMO</b><small>اسأل AMO</small></span><i aria-hidden="true"></i></button>
+<section id="amo-agent-panel" role="dialog" aria-label="مساعد AMO — وكيل محادثة AMO Studio" hidden>
+<div class="amo-agent-head"><div class="amo-agent-mark" aria-hidden="true"><svg class="amo-mark" viewBox="0 0 512 512" role="img" aria-label="AMO" focusable="false"><defs><clipPath id="amFeetB"><rect x="0" y="0" width="512" height="412"/></clipPath></defs><g clip-path="url(#amFeetB)" fill="none" stroke="#ff5448" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"><path d="M86 430L202 96L314 330L426 96L426 430"/><path d="M142 262H284"/></g></svg></div><div class="amo-agent-title"><b>مساعد AMO</b><small>مساعدك داخل الموقع</small></div><div class="amo-agent-actions"><button id="amo-agent-minimize" type="button" aria-label="تصغير مساعد AMO" title="تصغير">−</button><button id="amo-agent-close" type="button" aria-label="إغلاق مساعد AMO" title="إغلاق">×</button></div></div>
+<a class="amo-agent-wa" href="https://wa.me/201064723739" target="_blank" rel="noopener">تواصل على واتساب</a>
+<iframe id="amo-agent-frame" data-src="https://amo-agent.abdelaalmoustafaofficial.workers.dev/?v=20261224b" title="مساعد AMO — وكيل محادثة AMO Studio" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="clipboard-write"></iframe>
 </section>
 </div>
 <script>
