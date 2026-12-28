@@ -34,45 +34,96 @@ footer{flex:none;padding:0 14px 14px}
 </style>
 </head>
 <body>
-<div id="log" aria-live="polite"><div class="msg">جرّبني هنا، واسأل عن الخدمات والأسعار وطريقة الطلب.</div></div>
+<div id="log" aria-live="polite"><div class="msg" id="greeting"></div></div>
 <div class="chips">
-  <button type="button" class="chip">الخدمات</button>
-  <button type="button" class="chip">الأسعار</button>
-  <button type="button" class="chip">أجرّب إزاي؟</button>
-  <button type="button" class="chip">أطلب إزاي؟</button>
+  <button type="button" class="chip"></button>
+  <button type="button" class="chip"></button>
+  <button type="button" class="chip"></button>
+  <button type="button" class="chip"></button>
 </div>
 <form id="form">
-  <input id="q" type="text" placeholder="اكتب سؤالك هنا" autocomplete="off" aria-label="اكتب سؤالك هنا">
-  <button id="send" type="submit">إرسال</button>
+  <input id="q" type="text" autocomplete="off">
+  <button id="send" type="submit"></button>
 </form>
 <footer>
   <div class="cta">
-    <a class="primary" href="https://abd-elaal.nzmly.com/l/amo-agent" target="_blank" rel="noopener">اطلب عرض سعر</a>
-    <a class="secondary" href="https://amo-studio.pages.dev" target="_blank" rel="noopener">زور AMO Studio</a>
+    <a class="primary" id="cta1" href="https://abd-elaal.nzmly.com/l/amo-agent" target="_blank" rel="noopener"></a>
+    <a class="secondary" id="cta2" href="https://amo-studio.pages.dev" target="_blank" rel="noopener"></a>
   </div>
-  <p class="honest">ردود تجريبية مبنية على معلومات مضبوطة، والتخصيص الكامل بعد الطلب.</p>
+  <p class="honest" id="honest"></p>
 </footer>
 <script>
 (function(){
-  var log=document.getElementById("log"),form=document.getElementById("form"),q=document.getElementById("q"),sendBtn=document.getElementById("send"),busy=false;
-  function scrollDown(){log.scrollTo({top:log.scrollHeight,behavior:"smooth"});}
-  function add(text,cls){var d=document.createElement("div");d.className="msg "+(cls||"");d.textContent=text;log.appendChild(d);scrollDown();return d;}
-  async function ask(v){
-    v=(v||"").trim(); if(!v||busy) return;
-    busy=true; sendBtn.disabled=true; add(v,"me");
-    var t=add("","typing"); t.innerHTML="<i></i><i></i><i></i>";
-    try{
-      var r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message:v})});
-      var d=await r.json();
-      t.remove();
-      add(d.reply||"مش قادر أرد دلوقتي، جرّب تاني بعد شوية.","bot");
-    }catch(e){
-      t.remove(); add("حصلت مشكلة في الاتصال، جرّب تاني بعد شوية.","bot");
+  var LANG = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "ar";
+  var T = {
+    ar: {
+      title: "مساعد AMO",
+      greeting: "جرّبني هنا، واسأل عن الخدمات والأسعار وطريقة الطلب.",
+      chips: ["الخدمات", "الأسعار", "أجرّب إزاي؟", "أطلب إزاي؟"],
+      placeholder: "اكتب سؤالك هنا",
+      send: "إرسال",
+      cta1: "اطلب عرض سعر",
+      cta2: "زور AMO Studio",
+      honest: "ردود تجريبية مبنية على معلومات مضبوطة، والتخصيص الكامل بعد الطلب.",
+      error: "حصلت مشكلة في الاتصال، جرّب تاني بعد شوية.",
+      fallback: "مش قادر أرد دلوقتي، جرّب تاني بعد شوية."
+    },
+    en: {
+      title: "AMO assistant",
+      greeting: "Try me here: ask about the services, the prices, or how ordering works.",
+      chips: ["Services", "Pricing", "How do I try it?", "How do I order?"],
+      placeholder: "Type your question",
+      send: "Send",
+      cta1: "Request a quote",
+      cta2: "Visit AMO Studio",
+      honest: "Demo replies built on fixed information. Full tailoring comes after you order.",
+      error: "Something went wrong with the connection. Try again in a moment.",
+      fallback: "I can't answer right now. Try again in a moment."
     }
-    busy=false; sendBtn.disabled=false; q.focus(); scrollDown();
+  }[LANG];
+
+  document.documentElement.lang = LANG;
+  document.documentElement.dir = LANG === "en" ? "ltr" : "rtl";
+  document.title = T.title;
+  document.getElementById("greeting").textContent = T.greeting;
+  var chipEls = document.querySelectorAll(".chip");
+  for (var i = 0; i < chipEls.length; i++) chipEls[i].textContent = T.chips[i] || "";
+  var q = document.getElementById("q");
+  q.placeholder = T.placeholder;
+  q.setAttribute("aria-label", T.placeholder);
+  document.getElementById("send").textContent = T.send;
+  document.getElementById("cta1").textContent = T.cta1;
+  document.getElementById("cta2").textContent = T.cta2;
+  document.getElementById("honest").textContent = T.honest;
+
+  var log = document.getElementById("log"), form = document.getElementById("form"),
+      sendBtn = document.getElementById("send"), busy = false;
+
+  function scrollDown(){ log.scrollTo({top: log.scrollHeight, behavior: "smooth"}); }
+  function add(text, cls){ var d = document.createElement("div"); d.className = "msg " + (cls || ""); d.textContent = text; log.appendChild(d); scrollDown(); return d; }
+
+  async function ask(v){
+    v = (v || "").trim();
+    if (!v || busy) return;
+    busy = true; sendBtn.disabled = true; add(v, "me");
+    var t = add("", "typing"); t.innerHTML = "<i></i><i></i><i></i>";
+    try {
+      var r = await fetch("/api/chat" + (LANG === "en" ? "?lang=en" : ""), {
+        method: "POST",
+        headers: {"content-type": "application/json"},
+        body: JSON.stringify({message: v, lang: LANG})
+      });
+      var d = await r.json();
+      t.remove();
+      add(d.reply || T.fallback, "bot");
+    } catch (e) {
+      t.remove(); add(T.error, "bot");
+    }
+    busy = false; sendBtn.disabled = false; q.focus(); scrollDown();
   }
-  form.addEventListener("submit",function(e){e.preventDefault();var v=q.value;q.value="";ask(v);});
-  document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){ask(c.textContent);});});
+
+  form.addEventListener("submit", function(e){ e.preventDefault(); var v = q.value; q.value = ""; ask(v); });
+  chipEls.forEach(function(c){ c.addEventListener("click", function(){ ask(c.textContent); }); });
 })();
 </script>
 </body>
