@@ -117,6 +117,25 @@ section{padding:74px 0}
 .step .no::before{content:"STEP " counter(step)}
 .step h3{font-size:1.08rem;font-weight:700}
 .step p{margin:0;color:var(--muted);font-size:.96rem}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:26px}
+.offer>*{min-width:0}
+@media(max-width:860px){.offer{grid-template-columns:1fr}}
+.offer-card{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--bg);display:flex;flex-direction:column}
+.offer-card.dark{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:var(--shadow)}
+.offer-card .tag{align-self:flex-start}
+.offer-card h3{font-size:1.35rem;font-weight:800;margin:10px 0 4px}
+.offer-card .sub{color:var(--muted);font-size:.96rem;margin:0 0 14px}
+.offer-card.dark .sub{color:#c9d6ea}
+.offer-card ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.98rem}
+.offer-card li{display:flex;gap:10px}
+.offer-card li::before{content:"\2713";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(255,84,72,.14);color:var(--coral-d);display:grid;place-items:center;font-weight:900;font-size:.75rem;margin-top:3px}
+.offer-card.dark li::before{background:rgba(255,255,255,.14);color:#ffb3ad}
+.offer-card .price{margin-top:auto;padding-top:18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.offer-card .price b{font-size:2.1rem;font-weight:900;color:var(--coral-d);line-height:1}
+.offer-card.dark .price b{color:#ff8a80}
+.offer-card .price small{color:var(--muted);font-size:.86rem;max-width:30ch;line-height:1.45}
+.offer-card.dark .price small{color:#c9d6ea}
+.sub-h{font-size:.82rem;font-weight:800;margin:0 0 12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .packs{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:start}
 @media(max-width:900px){.packs{grid-template-columns:1fr}}
 .pack{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--bg)}
@@ -269,8 +288,8 @@ footer small{display:block;color:var(--muted);font-size:.86rem;max-width:70ch}
       </div>
       <div class="step">
         <span class="no"></span>
-        <h3>We build the month</h3>
-        <p>A 30-day plan, 10 ready-to-publish posts and 2 reel scripts, written in your voice. First draft in your hands within 3 days.</p>
+        <h3>We build your week</h3>
+        <p>Three designed posts, one reel script and the week's schedule, built from your products and the questions your customers ask. In your hands within 3 days.</p>
       </div>
       <div class="step">
         <span class="no"></span>
@@ -279,8 +298,8 @@ footer small{display:block;color:var(--muted);font-size:.86rem;max-width:70ch}
       </div>
       <div class="step">
         <span class="no"></span>
-        <h3>You decide what's next</h3>
-        <p>Once the work has been out on your page, we plan the next month from what it taught you — or we stop there, with everything you received still yours.</p>
+        <h3>Continue, or stop there</h3>
+        <p>If the week works, $50 more completes the month: $25 + $50 = $75. If it doesn't, you stop at $25 and keep everything you received.</p>
       </div>
     </div>
   </div>
@@ -289,33 +308,51 @@ footer small{display:block;color:var(--muted);font-size:.86rem;max-width:70ch}
   <div class="wrap">
     <div class="sec-head">
       <h2>Services and packages</h2>
-      <p>One clear package, plus the pieces companies ask for most. Everything is built from your own information, and you approve before anything is published.</p>
+      <p>One clear offer, plus the pieces companies ask for most. Everything is built from your own information, and you approve before anything is published.</p>
+    </div>
+    <div class="offer">
+      <article class="offer-card">
+        <span class="tag">Trial week</span>
+        <h3>Trial week — $25</h3>
+        <p class="sub">A real week built on your products, not a sample made for anyone.</p>
+        <ul>
+          <li>3 designed posts, ready to publish</li>
+          <li>1 reel script you shoot on your phone</li>
+          <li>The week's schedule: what goes out when, and why</li>
+          <li>Tone adjusted until it sounds like you</li>
+        </ul>
+        <div class="price"><b>$25</b><small>Fully deducted from the month if you continue · in your hands within 3 days</small></div>
+      </article>
+      <article class="offer-card dark">
+        <span class="tag">After the week</span>
+        <h3>The month — $75</h3>
+        <p class="sub">You pay $50 only after the week has been published on your page: $25 + $50 = $75.</p>
+        <ul>
+          <li>30-day plan with the order of the messages</li>
+          <li>12 designed posts, ready to publish</li>
+          <li>4 reel scripts you shoot on a phone</li>
+          <li>Two revisions</li>
+          <li>Full delivery within 7 days</li>
+        </ul>
+        <div class="price"><b>$75</b><small>For the first 3 clients only · after that the month is $95–110</small></div>
+      </article>
     </div>
     <div class="packs">
-      <article class="pack main">
-        <h3>Monthly content package</h3>
-        <p class="sub">For a store or a company page that needs to stop going quiet.</p>
-        <ul>
-          <li>A 30-day content plan: every post, its platform, its idea and its hook</li>
-          <li>10 ready-to-publish posts, written in Arabic</li>
-          <li>2 reel scripts you shoot on a phone</li>
-          <li>Two revisions per delivery</li>
-          <li>First draft in 3 days</li>
-          <li>Built only from your products, your prices and your way of working</li>
-        </ul>
-      </article>
       <div>
+        <p class="sub-h">Also available</p>
         <div class="small">
           <div class="item"><b>Platform management</b><span>Social pages, a LinkedIn company page or a YouTube channel, delivered in monthly batches. One revision per batch.</span></div>
           <div class="item"><b>Video editing and motion</b><span>Short-form edits, on-screen text and motion graphics, built on footage you already have.</span></div>
           <div class="item"><b>UI/UX design</b><span>Interfaces for a product, a store or a landing page, in the same identity as your content.</span></div>
           <div class="item"><b>Single services</b><span>Product descriptions and reel scripts on <a href="https://kafiil.com/service/254966" target="_blank" rel="noopener">Kafiil</a>, a video package on <a href="https://nafezly.com/service/124528" target="_blank" rel="noopener">Nafezly</a>.</span></div>
         </div>
+      </div>
+      <div>
         <div class="dont">
           <b>What we don't do</b>
           No invented numbers, results or testimonials. No promises of sales. No shooting. No paid ads. No publishing or replying from your account.
         </div>
-        <p class="price-note">Every project is quoted in writing before it starts: what's included, the delivery date and the number of revisions are fixed in that quote. Because scope sets the price, there is no figure on this page.</p>
+        <p class="price-note">The figures above are the current offer. Anything outside these packages is quoted in writing before it starts: what's included, the delivery date and the number of revisions are fixed in that quote.</p>
       </div>
     </div>
   </div>
