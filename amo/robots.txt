@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://amo-studio.pages.dev/sitemap.xml
+Sitemap: https://amo-studio.pages.dev/amo/sitemap.xml
