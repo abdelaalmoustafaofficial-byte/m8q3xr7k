@@ -25,3 +25,7 @@
 /amo/ /amo/ 200
 /amo/sitemap.xml /amo/sitemap.xml 200
 /amo/* /:splat 301
+
+# /preview/ was a temporary review copy, removed after the merge
+/preview/* /404.html 404
+/preview /404.html 404
