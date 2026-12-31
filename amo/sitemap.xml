@@ -13,13 +13,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://amo-studio.pages.dev/templates/</loc>
+    <loc>https://amo-studio.pages.dev/lessons/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url><loc>https://amo-studio.pages.dev/templates/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://amo-studio.pages.dev/codes/</loc>
+    <loc>https://amo-studio.pages.dev/templates/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url><loc>https://amo-studio.pages.dev/codes/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -251,5 +251,17 @@
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://amo-studio.pages.dev/ui-ux/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://amo-studio.pages.dev/agents/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
